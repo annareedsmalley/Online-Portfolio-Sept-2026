@@ -31,6 +31,7 @@ interface LinkProps {
   children: React.ReactNode;
   to: string;
   external?: boolean;
+  download?: string;
 }
 
 export const ActionButton = forwardRef<HTMLButtonElement, ButtonProps>(
@@ -53,11 +54,18 @@ export const ActionLink = ({
   children,
   to,
   external,
+  download,
 }: LinkProps) => {
   const cls = cn(base, sizeClasses[size], variantClasses[variant], className);
   if (external) {
     return (
-      <a href={to} target="_blank" rel="noopener noreferrer" className={cls}>
+      <a
+        href={to}
+        target={download ? undefined : "_blank"}
+        rel={download ? undefined : "noopener noreferrer"}
+        download={download}
+        className={cls}
+      >
         {children}
       </a>
     );
