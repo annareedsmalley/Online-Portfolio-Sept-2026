@@ -58,7 +58,7 @@ const Resume = () => {
               Location: Alameda, CA 94501, United States
             </P>
 
-            <div className="mt-2">
+            <div className="mt-6">
               <ActionLink to={resumeAsset.url} external download="anna-smalley-resume.pdf" variant="ghost" size="md">
                 Download Resume (PDF)
               </ActionLink>
@@ -262,8 +262,7 @@ const Resume = () => {
 
             <H2>Tools</H2>
             <P className="mt-3">
-              Figma · Jira · Confluence · Adobe Creative Suite · GitHub · Claude Code, Design and Cowork · Lovable · Google
-              Gemini
+              Figma · Jira · Confluence · Adobe Creative Suite · GitHub · Claude Code, Design and Cowork · Lovable · Gemini
             </P>
           </Reveal>
 

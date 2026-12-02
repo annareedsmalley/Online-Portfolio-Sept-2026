@@ -1,5 +1,5 @@
-# Resume fixes
+# Resume update
 
-- [x] Make both resume buttons download the new PDF without opening a blocked tab.
-- [x] Sync the on-page resume content with Anna_Smalley_Resume_12.2.26.pdf.
-- [x] Verify both downloads and the desktop/mobile layouts locally; hosted preview verification is limited by its login screen.
+- [x] Replace the downloadable PDF with Anna_Smalley_Resume_12.02.26.pdf.
+- [x] Sync the on-page resume and add 24px between the location and top download button.
+- [x] Verify both downloads against the tweaked upload and check the updated spacing.
